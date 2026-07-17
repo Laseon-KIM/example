@@ -41,8 +41,13 @@ python3 -m http.server 8000
 
 ## GitHub Pages 설정
 
-저장소의 Settings → Pages → Source 를 **Deploy from a branch**, 브랜치를 **main / (root)** 로
-지정하면 됩니다. 빌드 과정이 없어서 푸시하면 그대로 배포됩니다.
+저장소의 Settings → Pages → Source 를 **GitHub Actions** 로 한 번만 지정하면 됩니다.
+그다음부터는 `main` 에 푸시할 때마다 `.github/workflows/deploy.yml` 이 자동으로 배포합니다.
+빌드 과정이 없어서 저장소 파일이 그대로 올라갑니다.
 
-`.nojekyll` 파일은 지우지 마세요. 이 파일이 없으면 GitHub Pages가 `_` 로 시작하는
-`_screen.css` 와 `_template.html` 을 배포에서 제외합니다.
+배포 상태는 Actions 탭에서 볼 수 있고, 같은 탭의 **Deploy to GitHub Pages** → *Run workflow* 로
+푸시 없이 수동 배포도 가능합니다.
+
+`.nojekyll` 파일은 지우지 마세요. 지금의 Actions 배포에서는 Jekyll 이 돌지 않아 없어도 되지만,
+Source 를 *Deploy from a branch* 로 되돌리는 순간 이 파일이 없으면 `_` 로 시작하는
+`_screen.css` 와 `_template.html` 이 배포에서 조용히 빠집니다.
