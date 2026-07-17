@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>로그인</title>
+  <link rel="stylesheet" href="_screen.css">
+  <style>
+    .screen {
+      justify-content: center;
+      padding: 0 24px;
+      gap: 32px;
+    }
+
+    .logo {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #4c7dff, #7aa2ff);
+      align-self: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      text-align: center;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    label {
+      font-size: 13px;
+      color: #6b7280;
+    }
+
+    input {
+      padding: 14px;
+      border: 1px solid #e2e4e9;
+      border-radius: 10px;
+      font-size: 15px;
+    }
+
+    .primary {
+      width: 100%;
+      padding: 15px;
+      margin-top: 8px;
+      border: 0;
+      border-radius: 10px;
+      background: #4c7dff;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .link {
+      display: block;
+      margin-top: 20px;
+      color: #6b7280;
+      font-size: 13px;
+      text-align: center;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="screen safe-top safe-bottom">
+    <div class="logo"></div>
+    <h1>로그인</h1>
+
+    <form>
+      <div class="field">
+        <label for="email">이메일</label>
+        <input id="email" type="email" placeholder="you@example.com">
+      </div>
+      <div class="field">
+        <label for="password">비밀번호</label>
+        <input id="password" type="password" placeholder="••••••••">
+      </div>
+      <button class="primary" type="button">계속하기</button>
+      <a class="link" href="home.html">비밀번호를 잊으셨나요?</a>
+    </form>
+  </div>
+</body>
+</html>

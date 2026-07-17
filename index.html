@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>모바일 프로토타입</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <header class="sidebar__header">
+      <h1 class="sidebar__title">프로토타입</h1>
+      <p class="sidebar__subtitle">393 × 852</p>
+    </header>
+
+    <nav class="sidebar__nav">
+      <ul id="screen-list" class="screen-list"></ul>
+    </nav>
+
+    <footer class="sidebar__footer">
+      <button id="reload-btn" class="ghost-btn" type="button">새로고침</button>
+      <a class="ghost-btn" href="https://github.com/Laseon-KIM/example" target="_blank" rel="noopener">저장소</a>
+    </footer>
+  </aside>
+
+  <main class="canvas">
+    <div class="canvas__toolbar">
+      <span id="screen-title" class="canvas__title">화면을 선택하세요</span>
+      <button id="copy-link-btn" class="ghost-btn" type="button">링크 복사</button>
+    </div>
+
+    <div class="device">
+      <div class="device__notch"></div>
+      <iframe id="screen-frame" class="device__screen" title="모바일 화면 미리보기"></iframe>
+      <div class="device__home-indicator"></div>
+    </div>
+
+    <p class="canvas__hint">사이드바에서 화면을 선택하면 여기에 표시됩니다.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
